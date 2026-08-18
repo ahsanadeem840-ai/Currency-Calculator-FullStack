@@ -92,3 +92,23 @@ This builds and orchestrates:
 - Redis at `localhost:6379`
 - Backend API at `localhost:5000`
 - Frontend Web app at `localhost:3000`
+
+## 📸 Project Screenshots
+
+### 🏠 Currency Calculator
+![Currency Calculator](screenshots/home.png)
+
+### 💱 Currency Selection
+![Currency Selection](screenshots/currency-selection.png)
+
+### 💰 Conversion Result
+![Conversion Result](screenshots/conversion-result.png)
+
+### 🔐 Login
+![Login](screenshots/login.png)
+
+### 📊 Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 📜 Conversion History
+![Conversion History](screenshots/history.png)
